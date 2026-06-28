@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(231, 235, 238);
+}
+.parent{
+   display: inline-block;
+}
+.child{
+    display:inline-block;
+}
+hr{
+    color:#ff0000 ;
+}
+.line{
+    background-color: #d81212;
+    width: 800px;
+    height: 3px;
+}
+.child h1{
+    text-align: center;
+}
+label{
+    margin-left: 20px;
+}
+.input_form{
+    margin-top:  70px;
+    width: 300px;
+    height: 30px;
+    font-size: large;
+
+}
+.parent img{
+    height: 1130px;
+    width:1100px ;
+}
+.input_form.box{
+  margin: 0;
+  margin-left: 5px;
+}
+button{
+    margin: 10px 135px;
+}
+input[type="checkbox"]{
+    margin-right: 0;
+} 
